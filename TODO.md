@@ -41,6 +41,3 @@
     - Environment: `runs-on: [self-hosted, benchmark-runner]` (isolated bare-metal server to remove hypervisor/shared host noise).
     - Execution: Check out, install `pytest-benchmark`, run `pytest --benchmark-json=results.json tests/test_benchmark.py`.
     - Integration: Parse JSON and automatically update the Release description via GitHub CLI (`gh release edit`), or post a markdown speed summary using a webhook bot.
-
-
-
