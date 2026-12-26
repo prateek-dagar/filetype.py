@@ -1,10 +1,13 @@
 #!/usr/bin/env python
 
 import codecs
+import sys
+from pathlib import Path
 
 from setuptools import find_packages, setup
 
-from filetype import __version__
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from filetype import __version__  # noqa: E402
 
 setup(
     name="filetype2",

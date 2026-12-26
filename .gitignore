@@ -25,3 +25,4 @@ wheels/
 *.egg
 docs/_build/
 .python-version
+TODO.md

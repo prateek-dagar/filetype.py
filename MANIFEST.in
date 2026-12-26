@@ -17,7 +17,6 @@ include .coveragerc
 include .editorconfig
 include .pre-commit-config.yaml
 include .all-contributorsrc
-include TODO.md
 
 graft tests
 recursive-include examples *.py
