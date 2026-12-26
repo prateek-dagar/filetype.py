@@ -1,5 +1,6 @@
+from collections.abc import Sequence
 from pathlib import PurePath
-from typing import Any, Sequence
+from typing import Any
 
 from .types import Type
 
