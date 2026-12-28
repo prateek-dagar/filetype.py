@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.2-dev]
+
+202x-xx-xx • [full history](https://github.com/prateek-dagar/filetype.py/compare/v2.0.1...HEAD)
+
 ## [2.0.1] - 2026-12-28
 
 **Full Changelog**: https://github.com/prateek-dagar/filetype.py/compare/v2.0.0...v2.0.1
